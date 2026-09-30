@@ -29,5 +29,5 @@ Theses adds new extensions for all objects for reflections, and they are cached 
 Sets a field to the value and then gets cached
 
 ### GetCachedReflection
-Gets a field of an object and return its value, you can use the GetCachedReflection<T> function instead if you want it to return T instead of it returning an object
+Gets a field of an object and return its value, you can use the `GetCachedReflection<T>` function instead if you want it to return T instead of it returning an object
 
